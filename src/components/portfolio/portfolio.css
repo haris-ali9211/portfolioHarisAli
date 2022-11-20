@@ -1,0 +1,104 @@
+.portfolio_container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:2rem;
+    }
+
+.portfolio_item{
+        background:var(--color-bg-variant);
+        padding:1.6rem;
+        border-radius:1rem;
+        border:2px solid transparent;
+        transition:1s;
+        }
+
+.portfolio_item:hover{
+            padding:0rem;
+            border:2px solid var(--color-primary);
+            transition:1s;
+            }
+            .portfolio_item:hover .portfolio_item a{
+                padding:1rem;
+                background: red;
+                transition:1s;
+                }
+            .portfolio_item:hover .portfolio_item-image img{
+                border-radius:1rem;
+                border:2px solid transparent;
+                transition:.5s;
+                width: 100%;
+                height: 100%;
+                transition:1s;
+                }
+.portfolio_item-image img{
+                border-radius:.5rem;
+                border:2px solid transparent;
+                transition:.5s;
+                width: 100%;
+                height: 100%;
+                }
+                .portfolio-item-detail{         
+                transition:1s;  
+                padding:0 1.6rem;
+                }
+                .portfolio_item:hover .portfolio-item-detail{    
+                    /* margin: .25; */
+                    padding:0 1.6rem 1rem 1.6rem;
+                    transition:1s;
+                }
+                .portfolio_item .portfolio-item-detail a{ 
+                    transition:.75s;
+                    margin: 0 .5rem;
+                    padding: .25rem 1rem;
+                    }
+
+.load-more{
+    margin: 2rem 47% 6rem 47%;
+    padding: .25rem 1.5rem;
+}
+#portfolio{
+    margin-top: -22rem;
+    height: auto;
+    
+}
+/* ============================ MEDIA QUERIES (LARGE DEVICES) ================================== */
+@media screen and (max-width: 1500px) {
+}
+
+/* ============================ MEDIA QUERIES (LARGE DEVICES) ================================== */
+@media screen and (max-width: 1200px) {
+    .portfolio_container{
+        grid-template-columns:1fr 1fr;
+        gap:1.2rem;
+       }
+       .load-more{
+           margin: 2rem 0 6rem 45%;
+           padding: .25rem 1.5rem;
+       }
+}
+/* ============================ MEDIA QUERIES (SMALL DEVICES) ================================== */
+@media screen and (max-width: 600px) {
+    .portfolio_container{
+        display:grid;
+        grid-template-columns:repeat(1,1fr);
+        gap:2rem;
+       }
+.load-more{
+    margin: 2rem 0 6rem 35%;
+    padding: .25rem 1.5rem;
+}
+   
+}
+
+/* ============================ MEDIA QUERIES (EXTRA SMALL DEVICES) ================================== */
+@media screen and (max-width: 400px) {
+    .portfolio_container{
+        display:grid;
+        grid-template-columns:repeat(1,1fr);
+        gap:2rem;
+       }
+       .load-more{
+           margin: 2rem 40% 6rem 30%;
+           padding: .25rem 1.5rem;
+       }
+}
