@@ -8,7 +8,7 @@ const footer = () => {
   return (
     <>
     <footer>
-    <a href="#" className="footer_logo"> UMER FAROOQ <span className="wave">👋🏼</span> </a>
+    <a href="#" className="footer_logo"> HARIS ALI <span className="wave">👋🏼</span> </a>
     <ul className='permalinks'>
        <li><a href="#"> Home </a></li>
        <li><a href="#about"> About </a></li>
@@ -23,7 +23,7 @@ const footer = () => {
     </div>
 
           <div className="footer_copyright">
-            <small>&copy; Umer Farooq RUAR enterprises. All rights reserved.</small>
+            <small>&copy; Haris Ali RUAR enterprises. All rights reserved.</small>
           </div>
       </footer>
     </>

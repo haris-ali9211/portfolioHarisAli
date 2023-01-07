@@ -42,13 +42,13 @@ const contact = () => {
          <article className="contact_option">
            <MdOutlineEmail className="contact_option_icon"/>
             <h4>Email</h4>
-            <h5>uf80902@gmail.com</h5>
+            <h5>hariss.ali9211@gmail.com</h5>
             <a href="mailto: uf80902@gmail.com" target="_blank"> Send a message </a>
          </article>
          <article className="contact_option">
            <RiMessengerFill className="contact_option_icon"/>
             <h4>Messenger</h4>
-            <h5>Umer Farooq</h5>
+            <h5>Haris Ali</h5>
             <a href="https://m.me/umer.farooq" target="_blank"> Send a message </a>
          </article>
          <article className="contact_option">

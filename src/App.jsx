@@ -24,8 +24,6 @@ function App() {
         <Fade bottom><Portfolio/></Fade>        
         <Fade bottom><Contact/></Fade>
         <Fade bottom><Footer/></Fade> 
-        
-     
     </div>
    
     </>

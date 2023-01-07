@@ -31,9 +31,9 @@ const header = () => {
               startDelay={2000}
               cursorColor="var(--color-light)"
               multiText={[
-                'FOOTBALLER',
                 'MERN STACK DEVELOPER',
                 'REACT NATIVE DEVELOPER',
+                'BLOCKCHAIN DEVELOPER',
               ]}
 
               loop={true}

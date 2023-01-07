@@ -2,7 +2,7 @@ import React from 'react'
 import './experiance.css'
 import Progressbar from './progress_bar';
 import {BsPatchCheckFill} from 'react-icons/bs'
-import {SiHtml5} from 'react-icons/si'
+import {SiSolidity} from 'react-icons/si'
 import {SiCss3} from 'react-icons/si'
 import {SiJavascript} from 'react-icons/si'
 import {SiTailwindcss} from 'react-icons/si'
@@ -36,10 +36,10 @@ const experiance = () => {
           <article className='experience_details'>
               <div>
                 <div className='box'>
-                  <SiHtml5 className='experience_details_icon'/>
-                    <h4>HTML</h4>
+                  <SiSolidity className='experience_details_icon'/>
+                    <h4>Solidity</h4>
                 </div>
-                <Progressbar level="75"/>
+                <Progressbar level="55"/>
               </div>          
           </article>
           
