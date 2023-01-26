@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react'
 import CTA from './CTA'
 import "./header.css"
 import TypeWriterEffect from 'react-typewriter-effect';
@@ -11,6 +11,15 @@ const header = () => {
   var data1 = "<"
   var data2 = "/>"
 
+  const [showComponent, setShowComponent] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setShowComponent(true);
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <>
       <header id='home'>
@@ -20,7 +29,9 @@ const header = () => {
           {/* <p style={{display:inline-block}}>{data}</p><h1>{data1}</h1><p></p> */}
           <h5 className="text-light post">
 
-            <TypeWriterEffect
+
+            {
+              showComponent ? <TypeWriterEffect
               textStyle={{
                 textAlign: 'center',
                 fontFamily: 'Poppins',
@@ -41,6 +52,30 @@ const header = () => {
 
               typeSpeed={50}
             />
+            :
+            null
+            }
+            {/* <TypeWriterEffect
+              textStyle={{
+                textAlign: 'center',
+                fontFamily: 'Poppins',
+                color: 'var(--color-light)',
+                fontWeight: 400,
+                fontSize: '1.25em',
+              }}
+              startDelay={2000}
+              cursorColor="var(--color-light)"
+              multiText={[
+                'MERN STACK DEVELOPER',
+                'REACT NATIVE DEVELOPER',
+                'BLOCKCHAIN DEVELOPER',
+              ]}
+
+              loop={true}
+              nextTextDelay={2000}
+
+              typeSpeed={50}
+            /> */}
           </h5>
           <Fade top><CTA /></Fade>
           <HeaderSocials />

@@ -43,6 +43,7 @@ header{
     position: fixed;
     left: 2rem;
     bottom: auto;
+    z-index: 999;
    }
    
    .header_socials a{

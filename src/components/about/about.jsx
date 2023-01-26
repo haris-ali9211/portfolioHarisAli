@@ -35,11 +35,11 @@ const about = () => {
           <Fade right cascade>
             <div className="about-content">
               <p>
-                An ambitious, goal-oriented and self-taught web and mobile app
-                developer who wants to bring a change with his strong eye for
-                innovative designs and his multitasking skills. An eager
-                personality who is interested to discover the professional world
-                with his diversified knowledge.
+                I am a self-taught web and mobile app developer with a strong eye for innovative design and a keen
+                understanding of techniques geared toward optimum user experience. I am enthusiastic about blockchain and
+                dapp development, and have spent the last 6 months actively learning and building in this field. My passion and
+                dedication to blockchain technology have grown during this time, and I am excited to continue learning and
+                applying my knowledge to real-world projects.
               </p>
 
               <Fade bottom cascade delay={500}>

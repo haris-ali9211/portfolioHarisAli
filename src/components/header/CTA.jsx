@@ -1,5 +1,5 @@
 import React from 'react'
-import harisAli_CV from "../../assets/docs/Haris-Ali .pdf";
+import harisAli_CV from "../../assets/docs/HarisAli - Software Engineer.pdf";
 
 
 
